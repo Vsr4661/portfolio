@@ -52,12 +52,12 @@ export const profile = {
 export const experience: Experience[] = [
   {
     organisation: "AppBrew",
-    role: "Software Developer Intern",
+    role: "Software Developer",
     period: "Jun 2026 – Nov 2026",
     location: "India",
     stack: ["React Native", "TypeScript", "Shopify Storefront GraphQL", "Zustand", "GitHub Actions", "Fastlane"],
     points: [
-      "Contributed to the production launch of The Amyra Store on iOS and Android using React Native, TypeScript and Shopify Storefront GraphQL.",
+      "During my six-month internship, contributed to the production launch of The Amyra Store on iOS and Android using React Native, TypeScript and Shopify Storefront GraphQL.",
       "Built and maintained reusable UI components and customer-facing commerce features, including delivery-date estimates, cart notes, colour swatches, Judge.me reviews and WhatsApp support.",
       "Diagnosed shared component-library defects and an Android carousel swipe issue; collaborated with QA and resolved client-reported issues.",
       "Supported build signing and six CI/CD releases using GitHub Actions and Fastlane.",
