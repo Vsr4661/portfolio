@@ -18,25 +18,15 @@ Software Developer · Web & Mobile Applications · B.Tech CSE 2025
 
 ## About
 
-VAIBHAV ORIGINALS is a cinematic, dark-themed portfolio inspired by the way streaming services make a catalogue easy to browse. Projects appear as poster cards in horizontal rows, each opening a full case study — while the things recruiters need (professional experience, resume, contact details, skills) stay one click away.
+VAIBHAV ORIGINALS is a cinematic, dark-themed portfolio inspired by the way streaming services make a catalogue easy to browse. Projects appear as poster cards in a horizontal row, each opening a full case study — while the things recruiters need (professional experience, resume, contact details, skills) stay one click away.
 
 **Live:** https://portfolio-vsr4661s-projects.vercel.app/ — deployed on Vercel from the `main` branch.
 
 Every claim on the site is verified: project features are taken from each repository's source code, test counts from CI runs, and profile numbers from the Crio portfolio record. Screenshots are real captures of the actual apps.
 
-## Screenshots
+## Featured screenshot
 
-| Featured project | Project catalogue |
-|---|---|
-| ![Featured FitTrack section with a composite of three app screens, summary, tech tags and a Case Study button](docs/readme/featured.jpg) | ![Projects section with Featured and Frontend rows of poster-style project cards](docs/readme/projects.jpg) |
-| **Case study** | **Skills** |
-| ![FitTrack case study header with status, summary, GitHub button and app screens](docs/readme/case-study.jpg) | ![Skills grouped by category, each marked with where it is verified](docs/readme/skills.jpg) |
-
-<p align="center">
-  <img src="docs/readme/mobile.jpg" width="260" alt="Portfolio home page on a phone" />
-  &nbsp;&nbsp;
-  <img src="docs/readme/mobile-projects.jpg" width="260" alt="Swipeable project rows on a phone" />
-</p>
+![Sweety dashboard from the working application with synthetic demo data](public/projects/sweety/02-dashboard.webp)
 
 ## Featured work
 
@@ -44,18 +34,14 @@ Project names open the case study on the live site; *code* opens the repository.
 
 | Project | What it is | Stack |
 |---|---|---|
+| [**Sweety**](https://portfolio-vsr4661s-projects.vercel.app/projects/sweety) ([code](https://github.com/Vsr4661/sweety-glucose-tracker)) | Secure glucose journal with reading management, reports and automated tests | React, Node.js, Express, PostgreSQL, Playwright |
 | [**FitTrack**](https://portfolio-vsr4661s-projects.vercel.app/projects/fittrack) ([code](https://github.com/Vsr4661/fittrack)) | Social fitness tracker with real-time updates (in development) | React Native, Expo, Node.js, Express, PostgreSQL, Prisma, Redis, Socket.IO |
 | [**RouteCast**](https://portfolio-vsr4661s-projects.vercel.app/projects/routecast) ([code](https://github.com/Vsr4661/weather-aware-truck-routing)) | Picks the safest truck route from forecast weather, load and travel time | React, TypeScript, MapLibre GL, Django REST Framework, Docker |
-| [**TechZone**](https://portfolio-vsr4661s-projects.vercel.app/projects/techzone) ([code](https://github.com/Vsr4661/Ecommerce_store)) | E-commerce storefront with URL search and a persistent cart | React, Vite, React Router, Tailwind CSS, Context API |
 | [**Overfit**](https://portfolio-vsr4661s-projects.vercel.app/projects/overfit) ([code](https://github.com/Vsr4661/overfit-ecpmmerce)) | Streetwear store with Razorpay checkout, Printrove print-on-demand and an admin panel (team project; [live](https://overfit-tau.vercel.app/)) | Next.js, TypeScript, Prisma, Tailwind CSS, Razorpay |
-| [**Job Portal Dashboard**](https://portfolio-vsr4661s-projects.vercel.app/projects/job-portal) ([code](https://github.com/Vsr4661/job_portal_dashboard)) | Two-role job board: candidates apply, admins manage listings | React, Tailwind CSS, Context API |
-| [**Dubai Mall Sales Deck**](https://portfolio-vsr4661s-projects.vercel.app/projects/dubai-mall-deck) ([code](https://github.com/Vsr4661/dubai-mall-deck)) | Interactive sales-deck concept (interview assignment) | React, Tailwind CSS, Framer Motion |
-| [**Instagram Clone**](https://portfolio-vsr4661s-projects.vercel.app/projects/instagram-clone) ([code](https://github.com/Vsr4661/Instagram-clone-)) | Feed, stories, reels and chat screens | React Native, Expo |
-| [**QTripStatic**](https://portfolio-vsr4661s-projects.vercel.app/projects/qtripstatic) ([code](https://github.com/Vsr4661/qtrip-static)) | Responsive travel site (Crio micro-experience) | HTML, CSS, Bootstrap |
 
 ## Features
 
-- **Streaming-style catalogue** — poster cards in swipeable rows, generated from data; empty categories never render
+- **Streaming-style catalogue** — poster cards in a swipeable row, generated from a curated project collection
 - **Case study for every project** — purpose, features, screens, architecture, challenges and solutions, next steps
 - **Recruiter-first** — resume download in the navbar, hero and footer; email, LinkedIn and GitHub always reachable
 - **Honest by design** — skills are labelled *Crio verified*, *Used in projects*, *Resume* or *Learning*; missing demos and screenshots are stated, never faked

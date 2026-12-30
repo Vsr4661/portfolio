@@ -111,12 +111,8 @@ export const skillGroups: SkillGroup[] = [
       { name: "React Router", sources: ["project"] },
       { name: "Context API", sources: ["project"] },
       { name: "Tailwind CSS", sources: ["project", "resume"] },
-      { name: "Framer Motion", sources: ["project"] },
       { name: "MapLibre GL", sources: ["project"] },
-      { name: "Bootstrap", sources: ["crio", "project"] },
       { name: "Responsive Design", sources: ["crio", "project"] },
-      { name: "CSS Flexbox", sources: ["crio", "project"] },
-      { name: "CSS Positioning", sources: ["crio"] },
       { name: "Next.js", sources: ["project"] },
     ],
   },
@@ -160,10 +156,10 @@ export const skillGroups: SkillGroup[] = [
       { name: "Vercel", sources: ["project", "resume"] },
       { name: "Docker & Docker Compose", sources: ["project"] },
       { name: "Render", sources: ["project"] },
-      { name: "Netlify & Netlify CLI", sources: ["crio"] },
       { name: "Postman", sources: ["resume"] },
       { name: "GitHub Actions", sources: ["project", "resume"] },
       { name: "Jest", sources: ["project"] },
+      { name: "Playwright", sources: ["project"] },
     ],
   },
   {
@@ -172,7 +168,6 @@ export const skillGroups: SkillGroup[] = [
     skills: [
       { name: "Data Structures & Algorithms (109 problems)", sources: ["crio", "resume"] },
       { name: "Object-Oriented Programming", sources: ["resume"] },
-      { name: "HTTP Protocols", sources: ["crio", "resume"] },
     ],
   },
 ];
