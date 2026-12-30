@@ -1,5 +1,5 @@
 import { Award, Code2, Download, ExternalLink, GraduationCap, Link2 } from "lucide-react";
-import { experience, profile } from "@/data/profile";
+import { profile } from "@/data/profile";
 import { AnchorButton } from "@/components/ui/button";
 import { Reveal } from "@/components/ui/reveal";
 
@@ -64,28 +64,6 @@ export function About() {
             <p className="mt-2 inline-flex rounded-sm bg-success/15 px-2 py-0.5 text-xs font-semibold text-success">
               {profile.education.status}
             </p>
-          </Reveal>
-
-          <Reveal delay={0.12} className="rounded-lg bg-surface p-5 ring-1 ring-ink/5 sm:p-6">
-            <h3 className="font-bold">Experience</h3>
-            <ol className="mt-4 space-y-5">
-              {experience.map((item) => (
-                <li key={item.organisation} className="relative border-l border-line pl-4">
-                  <span aria-hidden className="absolute top-1.5 -left-[0.3rem] size-2.5 rounded-full bg-accent" />
-                  <p className="font-semibold">
-                    {item.role} <span className="text-muted">· {item.organisation}</span>
-                  </p>
-                  <p className="text-xs text-subtle">
-                    {item.period} · {item.location}
-                  </p>
-                  <ul className="mt-2 space-y-1 text-sm text-muted">
-                    {item.points.map((point) => (
-                      <li key={point}>{point}</li>
-                    ))}
-                  </ul>
-                </li>
-              ))}
-            </ol>
           </Reveal>
 
           <Reveal delay={0.16} className="rounded-lg bg-surface p-5 ring-1 ring-ink/5 sm:p-6">

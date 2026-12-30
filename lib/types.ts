@@ -88,4 +88,5 @@ export interface Experience {
   period: string;
   location: string;
   points: string[];
+  stack?: string[];
 }

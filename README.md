@@ -18,7 +18,7 @@ Software Developer · Web & Mobile Applications · B.Tech CSE 2025
 
 ## About
 
-VAIBHAV ORIGINALS is a cinematic, dark-themed portfolio inspired by the way streaming services make a catalogue easy to browse. Projects appear as poster cards in horizontal rows, each opening a full case study — while the things recruiters need (resume, contact details, skills) stay one click away.
+VAIBHAV ORIGINALS is a cinematic, dark-themed portfolio inspired by the way streaming services make a catalogue easy to browse. Projects appear as poster cards in horizontal rows, each opening a full case study — while the things recruiters need (professional experience, resume, contact details, skills) stay one click away.
 
 **Live:** https://portfolio-vsr4661s-projects.vercel.app/ — deployed on Vercel from the `main` branch.
 
@@ -81,14 +81,14 @@ Project names open the case study on the live site; *code* opens the repository.
 
 ```
 app/
-  page.tsx                  Home: hero, featured project, catalogue, skills, about, contact
+  page.tsx                  Home: hero, experience, featured project, catalogue, skills, about, contact
   projects/[slug]/page.tsx  Case-study pages, statically generated from data
   layout.tsx                Fonts, metadata, navbar, footer
   opengraph-image.tsx, sitemap.ts, robots.ts, not-found.tsx, error.tsx
 components/
   home/      Hero, featured project, project cards and rows
   project/   Case-study sections and screenshot gallery
-  sections/  Skills, About, Contact
+  sections/  Experience, Skills, About, Contact
   layout/    Navbar, footer, wordmark
   ui/        Buttons, tags, reveal animation, motion provider
 data/

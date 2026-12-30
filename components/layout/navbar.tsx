@@ -11,6 +11,7 @@ import { Wordmark } from "@/components/layout/wordmark";
 
 const links = [
   { href: "/", label: "Home" },
+  { href: "/#experience", label: "Experience" },
   { href: "/#projects", label: "Projects" },
   { href: "/#skills", label: "Skills" },
   { href: "/#about", label: "About" },
@@ -104,7 +105,7 @@ export function Navbar() {
           <span className="sr-only">, home</span>
         </Link>
 
-        <ul className="hidden items-center gap-1 md:flex">
+        <ul className="hidden items-center gap-1 lg:flex">
           {links.map((link) => (
             <li key={link.href}>
               <NavLink
@@ -136,7 +137,7 @@ export function Navbar() {
             aria-expanded={open}
             aria-controls="mobile-menu"
             aria-label={open ? "Close menu" : "Open menu"}
-            className="inline-flex size-11 items-center justify-center rounded-[var(--radius-card)] text-ink transition-colors hover:bg-ink/10 md:hidden"
+            className="inline-flex size-11 items-center justify-center rounded-[var(--radius-card)] text-ink transition-colors hover:bg-ink/10 lg:hidden"
           >
             {open ? <X aria-hidden className="size-6" /> : <Menu aria-hidden className="size-6" />}
           </button>
@@ -152,7 +153,7 @@ export function Navbar() {
             animate={{ opacity: 1, height: "auto" }}
             exit={{ opacity: 0, height: 0 }}
             transition={{ duration: 0.25, ease: [0.22, 1, 0.36, 1] }}
-            className="overflow-hidden border-t border-line/60 bg-canvas md:hidden"
+            className="overflow-hidden border-t border-line/60 bg-canvas lg:hidden"
           >
             <ul className="shell flex flex-col py-3">
               {links.map((link) => (

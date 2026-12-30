@@ -1,14 +1,14 @@
 import type { Experience, SkillGroup, SkillSource } from "@/lib/types";
 
 /**
- * Profile facts. Sources: Crio portfolio record (vsr4661, fetched 2026-10-16)
- * and the resume PDF shipped in /public/resume.
+ * Profile facts. Sources: Crio portfolio record (vsr4661, fetched 2026-10-16),
+ * the resume PDF shipped in /public/resume, and updated AppBrew experience confirmed in December 2026.
  */
 export const profile = {
   name: "Vaibhav Singh Rathore",
   shortName: "Vaibhav",
   role: "Software Developer",
-  positioning: "I build web and mobile applications and enjoy working through technical problems.",
+  positioning: "I build web and mobile applications, with hands-on experience shipping production e-commerce apps.",
   location: "Gurgaon, India",
   email: "vsr4661@gmail.com",
   github: "https://github.com/Vsr4661",
@@ -30,7 +30,7 @@ export const profile = {
     status: "Completed 2025",
   },
   about: [
-    "I'm a software developer with a B.Tech in Computer Science and Engineering, completed in 2025. I build interfaces with React, React Native and TypeScript, and I like turning a rough idea into something people can click through and use.",
+    "I'm a software developer with a B.Tech in Computer Science and Engineering, completed in 2025. At AppBrew, I contributed to production mobile commerce apps with React Native and TypeScript. I like turning a rough idea into something people can click through and use.",
     "My recent projects cover both ends of an app: React and React Native interfaces, and the APIs behind them in Node.js and Django — with databases, real-time updates, tests and CI. I also practise data structures and algorithms in Java.",
   ],
   interests: [
@@ -48,16 +48,19 @@ export const profile = {
   certifications: ["UpGrad — Object Oriented Principles in Java", "UpGrad — Object Oriented Analysis & Design"],
 } as const;
 
-/** From the resume PDF. Edit or remove entries here. */
+/** Professional experience, with the most recent role first. */
 export const experience: Experience[] = [
   {
     organisation: "AppBrew",
-    role: "Software Engineer Intern",
-    period: "Jun 2026 – Present",
+    role: "Software Developer Intern",
+    period: "Jun 2026 – Nov 2026",
     location: "India",
+    stack: ["React Native", "TypeScript", "Shopify Storefront GraphQL", "Zustand", "GitHub Actions", "Fastlane"],
     points: [
-      "Works on a React Native e-commerce platform with TypeScript, Shopify GraphQL, Zustand, GitHub Actions and Fastlane.",
-      "Launched The Amyra Store app on iOS and Android and built configurable commerce features such as an estimated-delivery-date widget and colour swatches.",
+      "Contributed to the production launch of The Amyra Store on iOS and Android using React Native, TypeScript and Shopify Storefront GraphQL.",
+      "Built and maintained reusable UI components and customer-facing commerce features, including delivery-date estimates, cart notes, colour swatches, Judge.me reviews and WhatsApp support.",
+      "Diagnosed shared component-library defects and an Android carousel swipe issue; collaborated with QA and resolved client-reported issues.",
+      "Supported build signing and six CI/CD releases using GitHub Actions and Fastlane.",
     ],
   },
   {
